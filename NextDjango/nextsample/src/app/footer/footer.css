@@ -1,0 +1,16 @@
+/* src/components/footer.css */
+
+.footer {
+    background-color: #2d3748; /* Tailwind's gray-800 */
+    color: #ffffff;
+    
+    
+}
+
+.footer a {
+    color: #edf2f7; /* Tailwind's gray-200 */
+}
+
+.footer a:hover {
+    color: #e2e8f0; /* Tailwind's gray-300 */
+}

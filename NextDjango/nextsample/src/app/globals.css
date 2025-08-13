@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Ensure the body has no margin or padding so it doesn't interfere */
+body {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+  }
+
+  
+  
+  /* Flex container for layout */
+  .layout-container {
+    display: flex; /* Enables flexbox layout */
+    flex-direction: row; /* Ensures sidebar and content are side by side */
+    min-height: 100vh; /* Make sure it takes full height of the viewport */
+  }
+  
+  /* Sidebar specific styling */
+  
+  
+  /* Main content area */
+  .main-content {
+    flex: 1; /* Take up remaining space */
+    padding: 20px;
+    background-color: #fff;
+  }
+  
